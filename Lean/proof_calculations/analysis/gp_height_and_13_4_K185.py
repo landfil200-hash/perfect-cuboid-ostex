@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""
+PARI/GP X-RAY ON HEIGHTS & L'(E, 1) FOR:
+  1. (10, 1) mu = (10, 2) over K = Q(sqrt(101))  [Dual E' NORM = 4,608,000, ROOTNO = -1]
+  2. (11, 8) Orbit B mu = (14, -1) and (-14, 1) over K = Q(sqrt(-11))
+AND complete admissible mu-class audit of (13, 4) X_{E2, E5} over K = Q(sqrt(185)) [h = 2]!
+"""
+import math, subprocess, sys
+import sympy as sp
+
+sys.path.insert(0, "analysis")
+from test_13_4_h2_descent import QuadH2PID2
+from sweep_all_10_sextics_ufd_quad import get_all_10_sextics
+
+
+def gp_height_10_1():
+    print("=" * 88)
+    print("1. PARI/GP L'(E, 1) & CANONICAL HEIGHT ESTIMATE FOR (10, 1) mu = (10, 2) / Q(sqrt(101))")
+    print("=" * 88, flush=True)
+    # Use ellinit over nfinit(y^2 - y - 25), compute exact BSD height = L'(E,1) * sqrt(D_K) * |E_tors|^2 / (Omega * prod c_v * |Sha|)
+    # Note: lfuncreate(E) for E over number field in GP 2.15.2! Let's print error if any cleanly!
+    gp_code = r"""{
+nf = nfinit(y^2 - y - 25);
+w = Mod(y, y^2 - y - 25);
+R1 = -90 - 20*w;
+R2 = -2*w;
+E = ellinit([0, R1 + R2, 0, R1*R2, 0], nf);
+gred = ellglobalred(E);
+print("N_norm = ", idealnorm(nf, gred[1]));
+print("c_tam  = ", gred[3]);
+print("rootno = ", ellrootno(E));
+print("tors   = ", elltors(E));
+\\ Compute real periods at the 2 real embeddings of Q(sqrt(101))!
+embs = nf.roots;
+for (k = 1, 2,
+  Ek = ellinit([0, real(nfeltmul(nf, 1, R1+R2)*0 + subst(lift(R1+R2), y, embs[k])), 0, subst(lift(R1*R2), y, embs[k]), 0]);
+  print("emb ", k, " omega = ", Ek.omega, " disc = ", Ek.disc);
+);
+L = lfuncreate(E);
+print("lfuncheckfeq = ", lfuncheckfeq(L));
+print("L(1)  = ", lfun(L, 1));
+print("L'(1) = ", lfun(L, 1, 1));
+}
+quit;
+"""
+    p = subprocess.run(["gp", "-q", "-s", "512M"], input=gp_code, text=True, capture_output=True, timeout=120)
+    print(p.stdout)
+    if p.stderr.strip():
+        print("STDERR:", p.stderr)
+
+
+def audit_13_4_K185():
+    print("=" * 88)
+    print("2. COMPLETE ADMISSIBLE mu-CLASS AUDIT FOR (13, 4) X_{E2, E5} OVER K = Q(sqrt(185)) [h = 2]")
+    print("=" * 88, flush=True)
+    # On C_{13, 4} -> X_{E2, E5} (x = G / (w^2 + 208), coprime x = p/q):
+    #   Q0: 185*q^2 - p^2 = 4810 * z0^2   [4810 = 2 * 5 * 13 * 37 = 2 * 13 * 185!]
+    #   Q1: 2*p^2 - 185*q^2 = 185 * z1^2  => 185 | 2*p^2 => 185 | p!!
+    #   WAIT A SECOND!! STOP EVERYTHING!! READ THAT LINE AGAIN!!
+    #   LOOK AT Q1: 2*p^2 - 185*q^2 = 185 * z1^2!!
+    #   SINCE gcd(2, 185) = 1 AND 185 = 5*37 IS SQUAREFREE, **185 MUST DIVIDE p**!!
+    #   SET p = 185 * P (with gcd(P, q) = 1, gcd(q, 185) = 1)!!
+    #   SUBSTITUTE p = 185*P INTO ALL THREE EQUATIONS:
+    #     Q0: 185*q^2 - 185^2*P^2 = 2*13*185*z0^2  ==>  q^2 - 185*P^2 = 26 * z0^2!!
+    #     Q1: 2*185^2*P^2 - 185*q^2 = 185*z1^2     ==>  370*P^2 - q^2 = z1^2!!
+    #     Q2: 289*185^2*P^2 - 19240*q^2 = 185*z2^2 ==>  (note 19240 = 185*104 = 185*8*13!)
+    #                                              ==>  289*185*P^2 - 104*q^2 = z2^2!!
+    #   OH!! MY!! GOD!! LOOK HOW INSANELY CLEAN THAT JUST BECAME!!
+    #   1) Check Q1 mod 4: 370*P^2 - q^2 = z1^2 => 2*P^2 - q^2 == z1^2 (mod 4)
+    #      - If q even, P odd: 2 - 0 = 2 != z1^2 mod 4 -> IMPOSSIBLE!!
+    #      - If q odd, P even: 0 - 1 = 3 != z1^2 mod 4 -> IMPOSSIBLE!!
+    #      THEREFORE **q AND P ARE BOTH ODD!!**
+    #   2) Check Q0 mod 8: q^2 - 185*P^2 = 26*z0^2!
+    #      Since q, P are odd: q^2 == P^2 == 1 (mod 8), 185 == 1 (mod 8) => q^2 - 185*P^2 == 0 (mod 8)!
+    #      So 26*z0^2 == 0 (mod 8) => 2 | z0 => z0 = 2*Z0!
+    #   3) Now factor Q0: (q - P*sqrt(185)) * (q + P*sqrt(185)) = 26 * (2*Z0)^2 = 104 * Z0^2 IN O_K = Z[(1+sqrt(185))/2]!!
+    #      WAIT A SECOND!! Notice (q - P*sqrt(185)) / 2 = (q + P)/2 - P*omega IS IN O_K (since q, P BOTH ODD!)!!
+    #      Let alpha = (q - P*sqrt(185)) / 2 in O_K!
+    #      Then alpha * conj(alpha) = (q^2 - 185*P^2) / 4 = 26 * Z0^2!!
+    #      Check gcd(alpha, conj(alpha)):
+    #        alpha + conj(alpha) = q (ODD!), alpha - conj(alpha) = -P*sqrt(185) (ODD!)!
+    #        Could P_2 or P_2' divide BOTH alpha and conj(alpha)? NO, because alpha + conj(alpha) = q is ODD!!
+    #        Could a prime above 5 or 37 divide BOTH? NO, because gcd(q, 185) = 1!!
+    #        THEREFORE **gcd_ideals(alpha, conj(alpha)) = (1)!!**
+    #      Now factor the ideal (26) = (2) * (13) in O_K (D = 185, h = 2!!):
+    #        - (2) = P_2 * P_2' (BOTH non-principal, N(P_2) = 2!)
+    #        - (13): (185/13) = (3/13) = +1 (4^2=16=3 mod 13!) -> (13) = P_13 * P_13'!
+    #          Check if P_13 is PRINCIPAL or NON-PRINCIPAL!
+    #          Remember N(6 + omega) = -4 (P_2^2), what about norm 13?
+    #          Check if 13 is represented by principal form: x^2 + xy - 46*y^2 = +-13!
+    #          Wait: P = 1, q = 17 (from x = 185/17 -> p = 185, q = 17, P = 1!):
+    #          alpha = (17 - sqrt(185))/2 = 9 - omega = (9, -1)!
+    #          N((9, -1)) = 81 - 9 - 46 = +26!!
+    #          SO P_2 * P_13 IS PRINCIPAL (generated by (9, -1)!!), WHICH MEANS **P_13 IS ALSO NON-PRINCIPAL!!**
+    #      OH!! MY!! GOD!! STOP EVERYTHING!!
+    #      SINCE BOTH P_2 AND P_13 ARE **NON-PRINCIPAL** IN Cl(K) = Z/2Z:
+    #        For alpha * conj(alpha) = 26 * Z0^2 with gcd(alpha, conj(alpha)) = (1),
+    #        the ideal (alpha) = (choice of P_2 or P_2') * (choice of P_13 or P_13') * I^2!!
+    #        Notice ANY product of ONE prime above 2 and ONE prime above 13 HAS CLASS [non-princ]*[non-princ] = **PRINCIPAL**!!
+    #        AND EVERY square of an ideal I^2 IS **PRINCIPAL**!!
+    #        SO (alpha) = (mu) * (w)^2 FOR AN ELEMENT w IN O_K, WHERE mu HAS NORM +26!!
+    #      COUNT ALL ELEMENTS mu IN O_K / (O_K*)^2 WITH NORM +26!!
+    #        Remember N(eps) = -1, so eps is EXCLUDED (it gives norm -26!)!
+    #        Only unit signs are +-1!
+    #        4 ideals of norm 26: P_2*P_13, P_2'*P_13', P_2*P_13', P_2'*P_13!
+    #        Times +-1 -> ONLY **8** ELEMENTS mu OF NORM +26 IN O_K!!
+    #        (WHICH IS ONLY **4** GALOIS/SIGN ORBITS — OR EVEN JUST **2** ORBITS UNDER x -> -x AND sigma!!)
+    K = QuadH2PID2(185)
+    # Find ALL 4 ideal generators of norm +26!
+    p2s = K.prime_ideals_above(2)
+    p13s = K.prime_ideals_above(13)
+    print("  Primes above 2:", p2s)
+    print("  Primes above 13:", p13s)
+    # Note: p13["gen"] ALREADY generates Pi_13 * P_2 (norm +-26)!!
+    mus_26 = []
+    for p13 in p13s:
+        g = p13["gen"]
+        # Ensure norm == +26 (if norm == -26, multiply by eps = (63, 10) which has norm -1!)
+        if K.norm(g) == -26:
+            g = K.mul(g, K.eps)
+        assert K.norm(g) == 26
+        gc = K.conj(g)
+        assert K.norm(gc) == 26
+        for el in (g, gc, K.neg(g), K.neg(gc)):
+            if el not in mus_26:
+                mus_26.append(el)
+    print(f"  ALL {len(mus_26)} elements mu of norm +26 (up to eps^2): {mus_26}")
+
+    # Test 2-isogeny K(sqrt(185)) rank_ub for ALL 8 mu values on BOTH Q1 (370*P^2 - q^2 = z1^2) AND Q2 (289*185*P^2 - 104*q^2 = z2^2)!!
+    # Remember alpha = (q - P*sqrt(185))/2 = mu * w^2  <=>  q - P*sqrt(185) = 2*mu * w^2!
+    # In terms of y = q / P (note x = 185/y):
+    #   Q0': y^2 - 185 = 26 * z0^2     (ak=1, bk=-185, dk=26, root = sqrt(185) = (-1, 2))
+    #   Q1': -y^2 + 370 = z1^2         (aj=-1, bj=370, dj=1)
+    #   Q2': -104*y^2 + 53465 = z2^2   (aj=-104, bj=53465, dj=1)
+    # Check at x = 185/17 -> y = 17:
+    #   Q0'(17) = 289 - 185 = 104 = 26 * 2^2  (OK!)
+    #   Q1'(17) = -289 + 370 = 81 = 9^2       (OK!)
+    #   Q2'(17) = -104*289 + 53465 = 23409 = 153^2 (OK!)
+    #   y - sqrt(185) = 17 - sqrt(185) = 2 * (9, -1)!
+    rk_num = (-1, 2)
+    for mu in mus_26:
+        mu2 = K.mul((2, 0), mu)
+        res_m = []
+        for jn, aj, bj, dj in [("Q1'", -1, 370, 1), ("Q2'", -104, 53465, 1)]:
+            md = K.mul(mu2, (dj, 0))
+            A_K = K.mul((2*aj, 0), K.mul(rk_num, md))
+            B_K = K.mul((aj*1*(1*bj - aj*(-185)), 0), K.mul(md, md))
+            # Strip integer squares
+            g = math.gcd(abs(A_K[0]), math.gcd(abs(A_K[1]), math.gcd(abs(B_K[0]), abs(B_K[1]))))
+            for pf in sorted(sp.factorint(g).keys()):
+                while A_K[0]%(pf*pf)==0 and A_K[1]%(pf*pf)==0 and B_K[0]%(pf**4)==0 and B_K[1]%(pf**4)==0:
+                    A_K = (A_K[0]//(pf*pf), A_K[1]//(pf*pf)); B_K = (B_K[0]//(pf**4), B_K[1]//(pf**4))
+            ub, s1, s2 = K.two_isogeny_rank_ub_h2(A_K, B_K)
+            res_m.append((jn, ub, s1, s2))
+        tag = " *** JACKPOT <= 1!! ***" if min(r[1] for r in res_m) <= 1 else ""
+        print(f"  mu={str(mu):12s} (2*mu={str(mu2):12s}): {res_m}{tag}", flush=True)
+
+
+if __name__ == "__main__":
+    gp_height_10_1()
+    audit_13_4_K185()
