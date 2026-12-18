@@ -1,0 +1,22 @@
+name = "PerfectCuboid"
+version = "12.0.0"
+defaultTargets = ["PerfectCuboid"]
+
+[[lean_lib]]
+name = "PerfectCuboid"
+srcDir = "."
+roots = [
+  "Module21_SaundersonDescent",
+  "Module23_GeneralEulerBrick",
+  "Module24_VanLuijkFibration",
+  "Module25_CompletenessAndFiber5",
+  "Module26_Genus5ChabautyAndBarriers",
+  "Module27_Fibers17to37Chabauty",
+  "Module28_QuadraticChabautyAndSeries41to65",
+  "Module29_UniformDescentAndFiber61",
+  "Module30_GlobalObstructionAndBand200",
+  "Module31",
+  "Module32",
+  "Module33",
+  "PerfectCuboid",
+]
