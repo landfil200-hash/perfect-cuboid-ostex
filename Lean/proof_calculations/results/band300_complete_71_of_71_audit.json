@@ -1,0 +1,312 @@
+{
+  "version": "v12.0",
+  "horizon_S": 300,
+  "total_coprime_pairs": 71,
+  "saunderson_squares": [
+    [
+      4,
+      3,
+      25
+    ],
+    [
+      12,
+      5,
+      169
+    ],
+    [
+      15,
+      8,
+      289
+    ]
+  ],
+  "fundamental_fibers_total": 68,
+  "fundamental_fibers_closed": 68,
+  "closure_fraction": "71/71 coprime pairs (68/68 fundamental fibers) = 100.000%",
+  "band_le_200_pairs": 48,
+  "band_le_200_fundamental": 46,
+  "band_200_to_300_pairs": 23,
+  "band_200_to_300_fundamental": 22,
+  "band_200_to_300_tier_counts": {
+    "Saunderson_square": 1,
+    "Tier_I_QC": 14,
+    "Tier_II_Qi_Chabauty": 3,
+    "Tier_III_RealQuad_Chabauty": 5
+  },
+  "final_5_v120_closures": [
+    {
+      "u": 12,
+      "v": 11,
+      "S": 265,
+      "field": "Q(sqrt(265))",
+      "h": 2,
+      "primes": [
+        13,
+        19,
+        41
+      ],
+      "cert": "closure_fiber_12_11_Qsqrt265.json"
+    },
+    {
+      "u": 13,
+      "v": 9,
+      "S": 250,
+      "field": "Q(sqrt(10))",
+      "h": 2,
+      "primes": [
+        7,
+        47
+      ],
+      "cert": "closure_fiber_13_9_Qsqrt10.json",
+      "rank_10_2g": true
+    },
+    {
+      "u": 14,
+      "v": 9,
+      "S": 277,
+      "field": "Q(i)",
+      "h": 1,
+      "primes": [
+        191,
+        131
+      ],
+      "cert": "closure_fiber_14_9_Qi.json",
+      "cells": "8/8 (4 E_A)"
+    },
+    {
+      "u": 13,
+      "v": 10,
+      "S": 269,
+      "field": "Q(i)",
+      "h": 1,
+      "primes": [
+        19,
+        43,
+        131,
+        127
+      ],
+      "cert": "closure_fiber_13_10_Qi.json",
+      "cells": "4/4 (LLL-69 22-digit P0 + conj_swap iso)"
+    },
+    {
+      "u": 15,
+      "v": 7,
+      "S": 274,
+      "field": "Q(sqrt(274))",
+      "h": 4,
+      "primes": [
+        19
+      ],
+      "cert": "closure_fiber_15_7_Qsqrt274.json",
+      "ramified_p2": true
+    }
+  ],
+  "band_200_to_300_fibers": [
+    {
+      "u": 11,
+      "v": 9,
+      "S": 202,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 13,
+      "v": 6,
+      "S": 205,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 14,
+      "v": 3,
+      "S": 205,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 13,
+      "v": 7,
+      "S": 218,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 11,
+      "v": 10,
+      "S": 221,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 14,
+      "v": 5,
+      "S": 221,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 15,
+      "v": 1,
+      "S": 226,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 15,
+      "v": 2,
+      "S": 229,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 13,
+      "v": 8,
+      "S": 233,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 15,
+      "v": 4,
+      "S": 241,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 13,
+      "v": 9,
+      "S": 250,
+      "tier": "Tier_III_RealQuad_Chabauty",
+      "method": "Elliptic-cover Chabauty (closure_fiber_13_9_Qsqrt10.json)",
+      "certificate": "proof_calculations/results/closure_fiber_13_9_Qsqrt10.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 16,
+      "v": 1,
+      "S": 257,
+      "tier": "Tier_III_RealQuad_Chabauty",
+      "method": "Elliptic-cover Chabauty (closure_fiber_16_1_Qsqrt257.json)",
+      "certificate": "proof_calculations/results/closure_fiber_16_1_Qsqrt257.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 12,
+      "v": 11,
+      "S": 265,
+      "tier": "Tier_III_RealQuad_Chabauty",
+      "method": "Elliptic-cover Chabauty (closure_fiber_12_11_Qsqrt265.json)",
+      "certificate": "proof_calculations/results/closure_fiber_12_11_Qsqrt265.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 16,
+      "v": 3,
+      "S": 265,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 13,
+      "v": 10,
+      "S": 269,
+      "tier": "Tier_II_Qi_Chabauty",
+      "method": "Elliptic-cover Chabauty (closure_fiber_13_10_Qi.json)",
+      "certificate": "proof_calculations/results/closure_fiber_13_10_Qi.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 15,
+      "v": 7,
+      "S": 274,
+      "tier": "Tier_III_RealQuad_Chabauty",
+      "method": "Elliptic-cover Chabauty (closure_fiber_15_7_Qsqrt274.json)",
+      "certificate": "proof_calculations/results/closure_fiber_15_7_Qsqrt274.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 14,
+      "v": 9,
+      "S": 277,
+      "tier": "Tier_II_Qi_Chabauty",
+      "method": "Elliptic-cover Chabauty (closure_fiber_14_9_Qi.json)",
+      "certificate": "proof_calculations/results/closure_fiber_14_9_Qi.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 16,
+      "v": 5,
+      "S": 281,
+      "tier": "Tier_III_RealQuad_Chabauty",
+      "method": "Elliptic-cover Chabauty (closure_fiber_16_5_Qsqrt281.json)",
+      "certificate": "proof_calculations/results/closure_fiber_16_5_Qsqrt281.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 15,
+      "v": 8,
+      "S": 289,
+      "tier": "Saunderson_square",
+      "method": "Saunderson square S=17^2 (Module 31)",
+      "certificate": "lean/Module31.lean",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 13,
+      "v": 11,
+      "S": 290,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 17,
+      "v": 1,
+      "S": 290,
+      "tier": "Tier_II_Qi_Chabauty",
+      "method": "Elliptic-cover Chabauty (closure_fiber_17_1_Qi.json)",
+      "certificate": "proof_calculations/results/closure_fiber_17_1_Qi.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 17,
+      "v": 2,
+      "S": 293,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    },
+    {
+      "u": 17,
+      "v": 3,
+      "S": 298,
+      "tier": "Tier_I_QC",
+      "method": "Tier I Quadratic Chabauty (rank<=1 factor)",
+      "certificate": "proof_calculations/results/quadratic_chabauty_band300.json",
+      "status": "UNCONDITIONALLY_CLOSED"
+    }
+  ]
+}

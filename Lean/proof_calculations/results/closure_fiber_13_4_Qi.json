@@ -1,0 +1,163 @@
+{
+  "fiber": [
+    13,
+    4
+  ],
+  "S": 185,
+  "field": "Q(i)",
+  "class_number": 1,
+  "cells_closed": {
+    "cell_1_((0,1),(0,221))": "E_D^((0,1)): TrueSel2=2 -> CT 2->0 (Module 31)",
+    "cell_2_((2405,0),(0,221))": "E_B^((0,221)): exact (1+i)-adic P^3 -> rank 0 (Module 31)",
+    "cell_3_((0,2405),(221,0))": "E_D^((0,2405)): TrueSel2=2 -> CT 2->0 (Module 31)",
+    "cell_4_((2405,0),(221,0))": "E_C^((221,0)): TrueSel2=5 -> 4x4 symplectic 6-way CT 5->1 + inert-prime Chabauty!"
+  },
+  "cell_4_E_C_221": {
+    "R1": [
+      -40885,
+      0
+    ],
+    "R2": [
+      0,
+      12580
+    ],
+    "TrueSel2_rank_ub": 5,
+    "CT_rank_F2": 4,
+    "proved_exact_Qi_rank": 1,
+    "symplectic_basis_4x4": [
+      [
+        [
+          8,
+          11
+        ],
+        [
+          43,
+          36
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      [
+        [
+          25,
+          70
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          9,
+          -2
+        ]
+      ],
+      [
+        [
+          -8,
+          11
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          52,
+          21
+        ]
+      ],
+      [
+        [
+          8,
+          11
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          52,
+          -21
+        ]
+      ]
+    ],
+    "six_way_verified_all_6_pairs": true,
+    "generator_P0": {
+      "X": [
+        -76960,
+        9,
+        0,
+        1
+      ],
+      "Y": [
+        3559400,
+        3,
+        60509800,
+        27
+      ]
+    },
+    "known_rational_x_points": [
+      [
+        -1,
+        1,
+        "676/1"
+      ],
+      [
+        1,
+        1,
+        "676/1"
+      ]
+    ],
+    "torsion_group": "(Z/2Z)^2",
+    "chabauty": {
+      "inert_prime_p": 43,
+      "order_m": 6,
+      "half_T": 3,
+      "kernel_index": 12,
+      "t_p": [
+        26,
+        35
+      ],
+      "saturation_witnesses": {
+        "2": "global_exact_sqrt_all_4_torsion",
+        "3": {
+          "p": 29,
+          "i_mod_p": 17,
+          "ord_Fp": 24
+        }
+      },
+      "surviving_admissible_disks": [
+        {
+          "coset": [
+            1,
+            1
+          ],
+          "x_mod_p": 31,
+          "type": "smooth_simple",
+          "Im_c1": 39,
+          "ok": true
+        },
+        {
+          "coset": [
+            5,
+            1
+          ],
+          "x_mod_p": 31,
+          "type": "smooth_simple",
+          "Im_c1": 4,
+          "ok": true
+        }
+      ],
+      "non_degenerate_points": []
+    }
+  },
+  "STATUS": "100% UNCONDITIONALLY CLOSED \u2014 ZERO PERFECT CUBOIDS ON FIBER (13, 4) [S = 185]",
+  "chabauty_prime_p_saturation_witness": {
+    "43_saturated_witness": {
+      "p": 353,
+      "i_mod_p": 42,
+      "ord_Fp": 344
+    }
+  }
+}

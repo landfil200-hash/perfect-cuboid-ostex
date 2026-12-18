@@ -1,0 +1,171 @@
+{
+  "fiber": [
+    13,
+    9
+  ],
+  "S": 250,
+  "D_sqfree": 10,
+  "class_number_QsqrtD": 2,
+  "jacobian_rank_Q": 10,
+  "rank_equals_2g_breakthrough": true,
+  "status": "UNCONDITIONALLY_CLOSED",
+  "method": "Class-number-free real-quadratic descent on X_{E1,E2} over Q(sqrt(10)) (h=2, ramified p=2,5) + E_C2 rank-2 branch pinning + exact bnfsunit P^3 Sel^2 (|Sel^2|=8, GROUP_CLOSED=1) + 2-prime inert CRT Chabauty + full saturation",
+  "ec2_basis": [
+    [
+      "1640250",
+      "9021375000"
+    ],
+    [
+      "158184000",
+      "2120654250000"
+    ]
+  ],
+  "cover_cert": {
+    "D": 10,
+    "cover_kind": "F_c1",
+    "R1": [
+      -18590,
+      0
+    ],
+    "R2": [
+      -14630,
+      -2200
+    ],
+    "d_sq": 540,
+    "P0_X": [
+      "11970",
+      "1800"
+    ],
+    "P0_Y": [
+      "291000",
+      "-11820"
+    ],
+    "sel2_verification": {
+      "h_K": 2,
+      "Cl_S": 1,
+      "num_S_primes": 7,
+      "S_sizes": [
+        4,
+        8,
+        8
+      ],
+      "true_sel2_order": 8,
+      "rank_K": 1,
+      "group_closed": true
+    },
+    "two_saturated": true,
+    "torsion_Z2xZ2_wits": [
+      [
+        31,
+        14,
+        32
+      ],
+      [
+        31,
+        17,
+        24
+      ],
+      [
+        37,
+        11,
+        40
+      ],
+      [
+        37,
+        26,
+        40
+      ]
+    ],
+    "odd_q_and_p_sat": {
+      "3": {
+        "p": 31,
+        "sqrtD_mod_p": 17,
+        "card_Fp": 24,
+        "witness_pt": [
+          9,
+          13
+        ]
+      },
+      "5": {
+        "p": 37,
+        "sqrtD_mod_p": 11,
+        "card_Fp": 40,
+        "witness_pt": [
+          7,
+          1
+        ]
+      },
+      "7": {
+        "p": 83,
+        "sqrtD_mod_p": 50,
+        "card_Fp": 84,
+        "witness_pt": [
+          23,
+          71
+        ]
+      },
+      "47": {
+        "p": 757,
+        "sqrtD_mod_p": 614,
+        "card_Fp": 752,
+        "witness_pt": [
+          376,
+          237
+        ]
+      }
+    },
+    "chabauty": [
+      {
+        "p": 7,
+        "m": 12,
+        "u0": [
+          0,
+          3
+        ],
+        "open_cosets": [
+          [
+            4,
+            6,
+            8
+          ],
+          [
+            2,
+            5,
+            7,
+            10
+          ],
+          [
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            10,
+            11
+          ]
+        ]
+      },
+      {
+        "p": 47,
+        "m": 15,
+        "u0": [
+          12,
+          20
+        ],
+        "open_cosets": [
+          [],
+          [],
+          [],
+          [
+            6,
+            9
+          ]
+        ]
+      }
+    ],
+    "elapsed_sec": 0.632
+  }
+}

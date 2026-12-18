@@ -1,0 +1,221 @@
+{
+  "fiber": [
+    10,
+    1
+  ],
+  "S": 101,
+  "field": "Q(sqrt(101))",
+  "class_number": 1,
+  "cover": "F_f2 = (m1, ms, p2, m2) on X_{E1, E2}(10, 1) [1-parameter degree-4 cover]",
+  "r3_branches": [
+    [
+      -56,
+      11
+    ],
+    [
+      -45,
+      -11
+    ]
+  ],
+  "model_Y2_X_XpR1_XpR2": {
+    "R1": [
+      -605,
+      110
+    ],
+    "R2": [
+      5,
+      0
+    ]
+  },
+  "FullSel2_rank_ub": 3,
+  "CT_4descent": {
+    "R1_minus": [
+      605,
+      -110
+    ],
+    "R2_minus": [
+      -5,
+      0
+    ],
+    "dA": [
+      [
+        -9,
+        -2
+      ],
+      [
+        -9,
+        -2
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "dB": [
+      [
+        1,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "minus_places": [
+      [
+        -5,
+        -1
+      ]
+    ],
+    "conic_witnesses": [
+      [
+        [
+          -1603361,
+          290204
+        ],
+        [
+          -358089,
+          64808
+        ],
+        [
+          -9,
+          -2
+        ]
+      ],
+      [
+        [
+          203,
+          -37
+        ],
+        [
+          912,
+          -165
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "six_way_invariance_verified": true,
+    "proved_exact_K_rank": 1
+  },
+  "torsion_group": "(Z/2Z)^2",
+  "torsion_witnesses_split_primes": [
+    [
+      13,
+      10,
+      16
+    ],
+    [
+      17,
+      11,
+      20
+    ]
+  ],
+  "generator_P0_from_T101": {
+    "X": [
+      1100,
+      -200
+    ],
+    "Y": [
+      33150,
+      -6000
+    ]
+  },
+  "saturation": {
+    "2_saturated": "global_exact_sqrt_check_all_4_torsion_translates",
+    "29_saturated_witness": {
+      "p": 211,
+      "theta_mod_p": 123,
+      "ord_Fp": 232
+    }
+  },
+  "chabauty": {
+    "inert_prime_p": 67,
+    "kernel_generator": "Q_ker = 29*P0 + T_2",
+    "index_in_EK": 116,
+    "raw_rational_T_cosets": [
+      [
+        0,
+        1,
+        35
+      ],
+      [
+        1,
+        0,
+        34
+      ],
+      [
+        8,
+        0,
+        13
+      ],
+      [
+        50,
+        0,
+        13
+      ],
+      [
+        57,
+        0,
+        34
+      ]
+    ],
+    "legendre_admissible_cosets": [
+      [
+        1,
+        0,
+        34
+      ],
+      [
+        57,
+        0,
+        34
+      ]
+    ],
+    "t_p_Qker": [
+      19,
+      66
+    ],
+    "t_p_58P0_crosscheck": [
+      38,
+      65
+    ],
+    "c1_at_P0": [
+      23,
+      10
+    ],
+    "Im_c1_nonzero": true,
+    "surviving_points": [
+      "\u00b1P0 (T = +101, degenerate t = 101/99)"
+    ],
+    "non_degenerate_points": []
+  },
+  "STATUS": "100% UNCONDITIONALLY CLOSED \u2014 ZERO PERFECT CUBOIDS ON FIBER (10, 1) [S = 101]",
+  "chabauty_prime_p_saturation_witness": {
+    "67_saturated_witness": {
+      "p": 251,
+      "theta_mod_p": 155,
+      "ord_Fp": 268
+    }
+  }
+}

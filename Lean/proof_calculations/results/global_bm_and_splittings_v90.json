@@ -1,0 +1,461 @@
+{
+  "pullback_collapse": [
+    {
+      "quotient": "X_{E0,E4}",
+      "splitting_field": "Q(i, sqrt(uv), sqrt(2), sqrt(S)) [deg <= 16; rel Q(i,sqrt(2uv),sqrt(S))]",
+      "factors": [
+        {
+          "factor": "Q1 = x^2 + 4A",
+          "kappa": "1",
+          "GD_sq": "1",
+          "rat_root": "(4*u*v + w**2)/w",
+          "roots": "\u00b14i*sqrt(uv)"
+        },
+        {
+          "factor": "Q2 = x^2 + 2A",
+          "kappa": "S",
+          "GD_sq": "G^2",
+          "rat_root": "1/(w*(u**2 + v**2))",
+          "roots": "\u00b12i*sqrt(2uv)"
+        },
+        {
+          "factor": "Q3 = S*x^2 + 2A(u-v)^2",
+          "kappa": "1",
+          "GD_sq": "D^2",
+          "rat_root": "1/w",
+          "roots": "\u00b12i*(u-v)*sqrt(2uv/S)"
+        }
+      ]
+    },
+    {
+      "quotient": "X_{E0,E5}",
+      "splitting_field": "Q(sqrt(uv), sqrt(2), sqrt(S)) [real, deg <= 8]",
+      "factors": [
+        {
+          "factor": "Q1 = x^2 - 4A",
+          "kappa": "1",
+          "GD_sq": "1",
+          "rat_root": "(4*u*v - w**2)/w",
+          "roots": "\u00b14*sqrt(uv)"
+        },
+        {
+          "factor": "Q2 = x^2 - 2A",
+          "kappa": "S",
+          "GD_sq": "G^2",
+          "rat_root": "1/(w*(u**2 + v**2))",
+          "roots": "\u00b12*sqrt(2uv)"
+        },
+        {
+          "factor": "Q3 = S*x^2 - 2A(u+v)^2",
+          "kappa": "1",
+          "GD_sq": "D^2",
+          "rat_root": "1/w",
+          "roots": "\u00b12*(u+v)*sqrt(2uv/S)"
+        }
+      ]
+    },
+    {
+      "quotient": "X_{E1,E2}",
+      "splitting_field": "Q(sqrt(S)) [UNIVERSAL QUADRATIC, deg = 2]",
+      "factors": [
+        {
+          "factor": "Q1 = x^2 - 1",
+          "kappa": "1",
+          "GD_sq": "D^2",
+          "rat_root": "4*u*v*w/(16*u**4*v**2 + 16*u**2*v**4 - 16*u**2*v**2*w**2 + u**2*w**4 + v**2*w**4)",
+          "roots": "\u00b11 [RATIONAL]"
+        },
+        {
+          "factor": "Q2 = S - (u-v)^2*x^2",
+          "kappa": "2*u*v*S",
+          "GD_sq": "D^2",
+          "rat_root": "(4*u*v - w**2)/(16*u**4*v**2 + 16*u**2*v**4 - 16*u**2*v**2*w**2 + u**2*w**4 + v**2*w**4)",
+          "roots": "\u00b1sqrt(S)/(u-v)"
+        },
+        {
+          "factor": "Q3 = (u+v)^2*x^2 - S",
+          "kappa": "2*u*v*S",
+          "GD_sq": "D^2",
+          "rat_root": "(4*u*v + w**2)/(16*u**4*v**2 + 16*u**2*v**4 - 16*u**2*v**2*w**2 + u**2*w**4 + v**2*w**4)",
+          "roots": "\u00b1sqrt(S)/(u+v)"
+        }
+      ]
+    },
+    {
+      "quotient": "X_{E1,E5}",
+      "splitting_field": "Q(sqrt(S), sqrt(2), sqrt(-2uv)) [deg <= 8]",
+      "factors": [
+        {
+          "factor": "Q1 = S - x^2",
+          "kappa": "2*u*v",
+          "GD_sq": "1",
+          "rat_root": "2*w*(u + v)/(4*u*v + w**2)",
+          "roots": "\u00b1sqrt(S)"
+        },
+        {
+          "factor": "Q2 = x^2 + 2uv",
+          "kappa": "S",
+          "GD_sq": "G^2",
+          "rat_root": "(u + v)/((u**2 + v**2)*(4*u*v + w**2))",
+          "roots": "\u00b1sqrt(-2uv)"
+        },
+        {
+          "factor": "Q3 = 2x^2 - (u-v)^2",
+          "kappa": "1",
+          "GD_sq": "1",
+          "rat_root": "(u + v)*(4*u*v - w**2)/(4*u*v + w**2)",
+          "roots": "\u00b1(u-v)/sqrt(2)"
+        }
+      ]
+    },
+    {
+      "quotient": "X_{E1,E4}",
+      "splitting_field": "Q(sqrt(S), sqrt(2), sqrt(2uv)) [real, deg <= 8]",
+      "factors": [
+        {
+          "factor": "Q1 = x^2 - S",
+          "kappa": "2*u*v",
+          "GD_sq": "1",
+          "rat_root": "2*w*(u - v)/(4*u*v - w**2)",
+          "roots": "\u00b1sqrt(S)"
+        },
+        {
+          "factor": "Q2 = x^2 - 2uv",
+          "kappa": "S",
+          "GD_sq": "G^2",
+          "rat_root": "(u - v)/((u**2 + v**2)*(4*u*v - w**2))",
+          "roots": "\u00b1sqrt(2uv)"
+        },
+        {
+          "factor": "Q3 = 2x^2 - (u+v)^2",
+          "kappa": "1",
+          "GD_sq": "1",
+          "rat_root": "(u - v)*(4*u*v + w**2)/(4*u*v - w**2)",
+          "roots": "\u00b1(u+v)/sqrt(2)"
+        }
+      ]
+    },
+    {
+      "quotient": "X_{E2,E5}",
+      "splitting_field": "Q(sqrt(S), sqrt(2), sqrt(uv)) [real, deg <= 8]",
+      "factors": [
+        {
+          "factor": "Q1 = S - x^2",
+          "kappa": "2*u*v*S",
+          "GD_sq": "1",
+          "rat_root": "2*w/(4*u*v + w**2)",
+          "roots": "\u00b1sqrt(S)"
+        },
+        {
+          "factor": "Q2 = 2x^2 - S",
+          "kappa": "S",
+          "GD_sq": "1",
+          "rat_root": "(4*u*v - w**2)/(4*u*v + w**2)",
+          "roots": "\u00b1sqrt(S/2)"
+        },
+        {
+          "factor": "Q3 = (u+v)^2*x^2 - 2uvS",
+          "kappa": "S",
+          "GD_sq": "D^2",
+          "rat_root": "1/(4*u*v + w**2)",
+          "roots": "\u00b1sqrt(2uvS)/(u+v)"
+        }
+      ]
+    },
+    {
+      "quotient": "X_{E2,E4}",
+      "splitting_field": "Q(sqrt(S), sqrt(2), sqrt(-uv)) [deg <= 8]",
+      "factors": [
+        {
+          "factor": "Q1 = x^2 - S",
+          "kappa": "2*u*v*S",
+          "GD_sq": "1",
+          "rat_root": "2*w/(4*u*v - w**2)",
+          "roots": "\u00b1sqrt(S)"
+        },
+        {
+          "factor": "Q2 = 2x^2 - S",
+          "kappa": "S",
+          "GD_sq": "1",
+          "rat_root": "(4*u*v + w**2)/(4*u*v - w**2)",
+          "roots": "\u00b1sqrt(S/2)"
+        },
+        {
+          "factor": "Q3 = (u-v)^2*x^2 + 2uvS",
+          "kappa": "S",
+          "GD_sq": "D^2",
+          "rat_root": "1/(4*u*v - w**2)",
+          "roots": "\u00b1sqrt(-2uvS)/(u-v)"
+        }
+      ]
+    },
+    {
+      "quotient": "X_{E4,E5}",
+      "splitting_field": "Q(i) [UNIVERSAL FIXED UFD QUADRATIC, deg = 2, h = 1 ALWAYS!]",
+      "factors": [
+        {
+          "factor": "Q1 = 1 - x^2",
+          "kappa": "u*v",
+          "GD_sq": "1",
+          "rat_root": "4*w/(4*u*v + w**2)",
+          "roots": "\u00b11 [RATIONAL]"
+        },
+        {
+          "factor": "Q2 = 1 + x^2",
+          "kappa": "2*S",
+          "GD_sq": "G^2",
+          "rat_root": "1/((u**2 + v**2)*(4*u*v + w**2))",
+          "roots": "\u00b1i"
+        },
+        {
+          "factor": "Q3 = (u+v)^2*x^2 + (u-v)^2",
+          "kappa": "2",
+          "GD_sq": "D^2",
+          "rat_root": "1/(4*u*v + w**2)",
+          "roots": "\u00b1i*(u-v)/(u+v)"
+        }
+      ]
+    },
+    {
+      "quotient": "X_{E0,E2}",
+      "splitting_field": "Q(i, sqrt(2uv)) [S-INDEPENDENT BIQUADRATIC, deg <= 4; Q(i) if 2uv=sq!]",
+      "factors": [
+        {
+          "factor": "Q1 = x^2 + A^2",
+          "kappa": "1",
+          "GD_sq": "G^2",
+          "rat_root": "1/w",
+          "roots": "\u00b1i*A"
+        },
+        {
+          "factor": "Q2 = x^2 - 2A(u-v)^2",
+          "kappa": "S",
+          "GD_sq": "1",
+          "rat_root": "(4*u*v - w**2)/w",
+          "roots": "\u00b12*(u-v)*sqrt(2uv)"
+        },
+        {
+          "factor": "Q3 = x^2 + 2A(u+v)^2",
+          "kappa": "S",
+          "GD_sq": "1",
+          "rat_root": "(4*u*v + w**2)/w",
+          "roots": "\u00b12i*(u+v)*sqrt(2uv)"
+        }
+      ]
+    },
+    {
+      "quotient": "X_{E0,E1}",
+      "splitting_field": "Q(i, sqrt(2uvS)) [BIQUADRATIC, deg <= 4]",
+      "factors": [
+        {
+          "factor": "Q1 = x^2 - A^2",
+          "kappa": "1",
+          "GD_sq": "D^2",
+          "rat_root": "1/w",
+          "roots": "\u00b1A [RATIONAL]"
+        },
+        {
+          "factor": "Q2 = x^2 - 2AS",
+          "kappa": "S",
+          "GD_sq": "1",
+          "rat_root": "(4*u*v - w**2)/w",
+          "roots": "\u00b12*sqrt(2uvS)"
+        },
+        {
+          "factor": "Q3 = x^2 + 2AS",
+          "kappa": "S",
+          "GD_sq": "1",
+          "rat_root": "(4*u*v + w**2)/w",
+          "roots": "\u00b12i*sqrt(2uvS)"
+        }
+      ]
+    }
+  ],
+  "H2_Qi_covers": [
+    {
+      "roots": [
+        "1",
+        "-1",
+        "i",
+        "-i"
+      ],
+      "matched": [
+        "E1"
+      ],
+      "j_sym": "1728",
+      "j_6_5": "1728"
+    },
+    {
+      "roots": [
+        "1",
+        "-1",
+        "i",
+        "i*(u-v)/(u+v)"
+      ],
+      "matched": [
+        "E_B"
+      ],
+      "j_sym": "-64*(u**2 - 3*v**2)**3/(v**2*(u - I*v)**2*(u + I*v)**2)",
+      "j_6_5": "3796416/93025"
+    },
+    {
+      "roots": [
+        "1",
+        "-1",
+        "i",
+        "-i*(u-v)/(u+v)"
+      ],
+      "matched": [
+        "E_A"
+      ],
+      "j_sym": "64*(3*u**2 - v**2)**3/(u**2*(u - I*v)**2*(u + I*v)**2)",
+      "j_6_5": "9148592/33489"
+    },
+    {
+      "roots": [
+        "1",
+        "-1",
+        "-i",
+        "i*(u-v)/(u+v)"
+      ],
+      "matched": [
+        "E_A"
+      ],
+      "j_sym": "64*(3*u**2 - v**2)**3/(u**2*(u - I*v)**2*(u + I*v)**2)",
+      "j_6_5": "9148592/33489"
+    },
+    {
+      "roots": [
+        "1",
+        "-1",
+        "-i",
+        "-i*(u-v)/(u+v)"
+      ],
+      "matched": [
+        "E_B"
+      ],
+      "j_sym": "-64*(u**2 - 3*v**2)**3/(v**2*(u - I*v)**2*(u + I*v)**2)",
+      "j_6_5": "3796416/93025"
+    },
+    {
+      "roots": [
+        "1",
+        "-1",
+        "i*(u-v)/(u+v)",
+        "-i*(u-v)/(u+v)"
+      ],
+      "matched": [
+        "E2"
+      ],
+      "j_sym": "1024*(u**2 - 3*v**2)**3*(3*u**2 - v**2)**3/((-1 + I)**4*(1 + I)**4*(u - v)**2*(u + v)**2*(u - I*v)**4*(u + I*v)**4)",
+      "j_6_5": "-2170741315392/1675346761"
+    },
+    {
+      "roots": [
+        "1",
+        "i",
+        "-i",
+        "i*(u-v)/(u+v)"
+      ],
+      "matched": [
+        "E_C"
+      ],
+      "j_sym": "-256*(u**2 + I*u*v - v**2)**3/(u**2*v**2*(u + I*v)**2)",
+      "j_6_5": "81834176/837225 - 6506368*I/55815"
+    },
+    {
+      "roots": [
+        "1",
+        "i",
+        "-i",
+        "-i*(u-v)/(u+v)"
+      ],
+      "matched": [],
+      "j_sym": "-256*(u**2 - I*u*v - v**2)**3/(u**2*v**2*(u - I*v)**2)",
+      "j_6_5": "81834176/837225 + 6506368*I/55815"
+    },
+    {
+      "roots": [
+        "1",
+        "i",
+        "i*(u-v)/(u+v)",
+        "-i*(u-v)/(u+v)"
+      ],
+      "matched": [],
+      "j_sym": "-256*(u**4 + I*u**3*v - 2*u**2*v**2 + I*u*v**3 + v**4)**3/(u**2*v**2*(u - v)**2*(u + v)**2*(u - I*v)**2*(u + I*v)**2)",
+      "j_6_5": "642051776/837225 + 141012352*I/36905"
+    },
+    {
+      "roots": [
+        "1",
+        "-i",
+        "i*(u-v)/(u+v)",
+        "-i*(u-v)/(u+v)"
+      ],
+      "matched": [
+        "E_D"
+      ],
+      "j_sym": "-256*(u**4 - I*u**3*v - 2*u**2*v**2 - I*u*v**3 + v**4)**3/(u**2*v**2*(u - v)**2*(u + v)**2*(u - I*v)**2*(u + I*v)**2)",
+      "j_6_5": "642051776/837225 - 141012352*I/36905"
+    },
+    {
+      "roots": [
+        "-1",
+        "i",
+        "-i",
+        "i*(u-v)/(u+v)"
+      ],
+      "matched": [],
+      "j_sym": "-256*(u**2 - I*u*v - v**2)**3/(u**2*v**2*(u - I*v)**2)",
+      "j_6_5": "81834176/837225 + 6506368*I/55815"
+    },
+    {
+      "roots": [
+        "-1",
+        "i",
+        "-i",
+        "-i*(u-v)/(u+v)"
+      ],
+      "matched": [
+        "E_C"
+      ],
+      "j_sym": "-256*(u**2 + I*u*v - v**2)**3/(u**2*v**2*(u + I*v)**2)",
+      "j_6_5": "81834176/837225 - 6506368*I/55815"
+    },
+    {
+      "roots": [
+        "-1",
+        "i",
+        "i*(u-v)/(u+v)",
+        "-i*(u-v)/(u+v)"
+      ],
+      "matched": [
+        "E_D"
+      ],
+      "j_sym": "-256*(u**4 - I*u**3*v - 2*u**2*v**2 - I*u*v**3 + v**4)**3/(u**2*v**2*(u - v)**2*(u + v)**2*(u - I*v)**2*(u + I*v)**2)",
+      "j_6_5": "642051776/837225 - 141012352*I/36905"
+    },
+    {
+      "roots": [
+        "-1",
+        "-i",
+        "i*(u-v)/(u+v)",
+        "-i*(u-v)/(u+v)"
+      ],
+      "matched": [],
+      "j_sym": "-256*(u**4 + I*u**3*v - 2*u**2*v**2 + I*u*v**3 + v**4)**3/(u**2*v**2*(u - v)**2*(u + v)**2*(u - I*v)**2*(u + I*v)**2)",
+      "j_6_5": "642051776/837225 + 141012352*I/36905"
+    },
+    {
+      "roots": [
+        "i",
+        "-i",
+        "i*(u-v)/(u+v)",
+        "-i*(u-v)/(u+v)"
+      ],
+      "matched": [],
+      "j_sym": "256*(u**4 - u**2*v**2 + v**4)**3/(u**4*v**4*(u - v)**2*(u + v)**2)",
+      "j_6_5": "17029316176/6125625"
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "s50_p13": {
+    "label": "Fiber (7,1) [S=50, d=2] via X_{E1,E5} (p=13)",
+    "u": 7,
+    "v": 1,
+    "S": 50,
+    "p_qc": 13,
+    "M_sieve": 10140,
+    "omega_size": 4,
+    "saturation": {
+      "3": {
+        "E1": {
+          "l": 23,
+          "card": 24,
+          "ord_P": 3,
+          "vq": 1
+        },
+        "E2": {
+          "l": 13,
+          "card": 12,
+          "ord_P": 6,
+          "vq": 1
+        }
+      },
+      "5": {
+        "E1": {
+          "l": 13,
+          "card": 20,
+          "ord_P": 10,
+          "vq": 1
+        },
+        "E2": {
+          "l": 31,
+          "card": 40,
+          "ord_P": 10,
+          "vq": 1
+        }
+      },
+      "13": {
+        "E1": {
+          "l": 41,
+          "card": 52,
+          "ord_P": 26,
+          "vq": 1
+        },
+        "E2": {
+          "l": 103,
+          "card": 104,
+          "ord_P": 26,
+          "vq": 1
+        }
+      }
+    },
+    "surviving_mw_cosets": 4,
+    "surviving_disks_mod_p": [
+      "6",
+      "7"
+    ],
+    "total_strassmann_half_disks": 8,
+    "total_zp_roots_half_disks": 6,
+    "known_orbits_verified": 1,
+    "surviving_extra_roots": 0
+  },
+  "s50_p17": {
+    "label": "Fiber (7,1) [S=50, d=2] via X_{E1,E5} (p=17)",
+    "u": 7,
+    "v": 1,
+    "S": 50,
+    "p_qc": 17,
+    "M_sieve": 17340,
+    "omega_size": 4,
+    "saturation": {
+      "3": {
+        "E1": {
+          "l": 23,
+          "card": 24,
+          "ord_P": 3,
+          "vq": 1
+        },
+        "E2": {
+          "l": 13,
+          "card": 12,
+          "ord_P": 6,
+          "vq": 1
+        }
+      },
+      "5": {
+        "E1": {
+          "l": 13,
+          "card": 20,
+          "ord_P": 10,
+          "vq": 1
+        },
+        "E2": {
+          "l": 31,
+          "card": 40,
+          "ord_P": 10,
+          "vq": 1
+        }
+      },
+      "17": {
+        "E1": {
+          "l": 67,
+          "card": 68,
+          "ord_P": 17,
+          "vq": 1
+        },
+        "E2": {
+          "l": 61,
+          "card": 68,
+          "ord_P": 34,
+          "vq": 1
+        }
+      }
+    },
+    "surviving_mw_cosets": 4,
+    "surviving_disks_mod_p": [
+      "11",
+      "6"
+    ],
+    "total_strassmann_half_disks": 8,
+    "total_zp_roots_half_disks": 4,
+    "known_orbits_verified": 1,
+    "surviving_extra_roots": 0
+  },
+  "d65_74_p17": {
+    "label": "Fiber (7,4) [d=65] via X_{E1,E2} (p=17)",
+    "u": 7,
+    "v": 4,
+    "S": 65,
+    "p_qc": 17,
+    "M_sieve": 17340,
+    "omega_size": 16,
+    "saturation": {
+      "3": {
+        "E1": {
+          "l": 19,
+          "card": 24,
+          "ord_P": 12,
+          "vq": 1
+        },
+        "E2": {
+          "l": 23,
+          "card": 24,
+          "ord_P": 12,
+          "vq": 1
+        }
+      },
+      "5": {
+        "E1": {
+          "l": 17,
+          "card": 20,
+          "ord_P": 5,
+          "vq": 1
+        },
+        "E2": {
+          "l": 19,
+          "card": 20,
+          "ord_P": 10,
+          "vq": 1
+        }
+      },
+      "17": {
+        "E1": {
+          "l": 71,
+          "card": 68,
+          "ord_P": 34,
+          "vq": 1
+        },
+        "E2": {
+          "l": 67,
+          "card": 68,
+          "ord_P": 34,
+          "vq": 1
+        }
+      }
+    },
+    "surviving_mw_cosets": 12,
+    "surviving_disks_mod_p": [
+      "14",
+      "3"
+    ],
+    "total_strassmann_half_disks": 32,
+    "total_zp_roots_half_disks": 18,
+    "known_orbits_verified": 1,
+    "surviving_extra_roots": 0
+  },
+  "d65_74_p29": {
+    "label": "Fiber (7,4) [d=65] via X_{E1,E2} (p=29)",
+    "u": 7,
+    "v": 4,
+    "S": 65,
+    "p_qc": 29,
+    "M_sieve": 50460,
+    "omega_size": 16,
+    "saturation": {
+      "3": {
+        "E1": {
+          "l": 19,
+          "card": 24,
+          "ord_P": 12,
+          "vq": 1
+        },
+        "E2": {
+          "l": 23,
+          "card": 24,
+          "ord_P": 12,
+          "vq": 1
+        }
+      },
+      "5": {
+        "E1": {
+          "l": 17,
+          "card": 20,
+          "ord_P": 5,
+          "vq": 1
+        },
+        "E2": {
+          "l": 19,
+          "card": 20,
+          "ord_P": 10,
+          "vq": 1
+        }
+      },
+      "29": {
+        "E1": {
+          "l": 103,
+          "card": 116,
+          "ord_P": 58,
+          "vq": 1
+        },
+        "E2": {
+          "l": 97,
+          "card": 116,
+          "ord_P": 58,
+          "vq": 1
+        }
+      }
+    },
+    "surviving_mw_cosets": 132,
+    "surviving_disks_mod_p": [
+      "20",
+      "9"
+    ],
+    "total_strassmann_half_disks": 32,
+    "total_zp_roots_half_disks": 12,
+    "known_orbits_verified": 1,
+    "surviving_extra_roots": 0
+  },
+  "d58_73_p11": {
+    "label": "Fiber (7,3) [d=58] via X_{E0,E5} (p=11)",
+    "u": 7,
+    "v": 3,
+    "S": 58,
+    "p_qc": 11,
+    "M_sieve": 7260,
+    "omega_size": 8,
+    "saturation": {
+      "3": {
+        "E1": {
+          "l": 17,
+          "card": 12,
+          "ord_P": 6,
+          "vq": 1
+        },
+        "E2": {
+          "l": 13,
+          "card": 12,
+          "ord_P": 6,
+          "vq": 1
+        }
+      },
+      "5": {
+        "E1": {
+          "l": 13,
+          "card": 20,
+          "ord_P": 10,
+          "vq": 1
+        },
+        "E2": {
+          "l": 17,
+          "card": 20,
+          "ord_P": 10,
+          "vq": 1
+        }
+      },
+      "11": {
+        "E1": {
+          "l": 71,
+          "card": 88,
+          "ord_P": 11,
+          "vq": 1
+        },
+        "E2": {
+          "l": 71,
+          "card": 88,
+          "ord_P": 11,
+          "vq": 1
+        }
+      }
+    },
+    "surviving_mw_cosets": 4,
+    "surviving_disks_mod_p": [
+      "1",
+      "10"
+    ],
+    "total_strassmann_half_disks": 16,
+    "total_zp_roots_half_disks": 10,
+    "known_orbits_verified": 1,
+    "surviving_extra_roots": 0
+  },
+  "d58_73_p13": {
+    "label": "Fiber (7,3) [d=58] via X_{E0,E5} (p=13)",
+    "u": 7,
+    "v": 3,
+    "S": 58,
+    "p_qc": 13,
+    "M_sieve": 10140,
+    "omega_size": 8,
+    "saturation": {
+      "3": {
+        "E1": {
+          "l": 17,
+          "card": 12,
+          "ord_P": 6,
+          "vq": 1
+        },
+        "E2": {
+          "l": 13,
+          "card": 12,
+          "ord_P": 6,
+          "vq": 1
+        }
+      },
+      "5": {
+        "E1": {
+          "l": 13,
+          "card": 20,
+          "ord_P": 10,
+          "vq": 1
+        },
+        "E2": {
+          "l": 17,
+          "card": 20,
+          "ord_P": 10,
+          "vq": 1
+        }
+      },
+      "13": {
+        "E1": {
+          "l": 53,
+          "card": 52,
+          "ord_P": 26,
+          "vq": 1
+        },
+        "E2": {
+          "l": 107,
+          "card": 104,
+          "ord_P": 52,
+          "vq": 1
+        }
+      }
+    },
+    "surviving_mw_cosets": 4,
+    "surviving_disks_mod_p": [
+      "10",
+      "3"
+    ],
+    "total_strassmann_half_disks": 16,
+    "total_zp_roots_half_disks": 12,
+    "known_orbits_verified": 1,
+    "surviving_extra_roots": 0
+  }
+}

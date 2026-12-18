@@ -1,0 +1,126 @@
+{
+  "d85_76_p29": {
+    "label": "Fiber (7,6) [d=85] via X_{E0,E2} (p=29)",
+    "u": 7,
+    "v": 6,
+    "S": 85,
+    "p_qc": 29,
+    "M_sieve": 50460,
+    "omega_size": 8,
+    "saturation": {
+      "3": {
+        "E1": {
+          "l": 11,
+          "card": 12,
+          "ord_P": 6,
+          "vq": 1
+        },
+        "E2": {
+          "l": 23,
+          "card": 24,
+          "ord_P": 6,
+          "vq": 1
+        }
+      },
+      "5": {
+        "E1": {
+          "l": 19,
+          "card": 20,
+          "ord_P": 5,
+          "vq": 1
+        },
+        "E2": {
+          "l": 37,
+          "card": 40,
+          "ord_P": 10,
+          "vq": 1
+        }
+      },
+      "29": {
+        "E1": {
+          "l": 97,
+          "card": 116,
+          "ord_P": 29,
+          "vq": 1
+        },
+        "E2": {
+          "l": 743,
+          "card": 696,
+          "ord_P": 174,
+          "vq": 1
+        }
+      }
+    },
+    "surviving_mw_cosets": 13456,
+    "surviving_disks_mod_p": [
+      "21",
+      "8"
+    ],
+    "total_strassmann_half_disks": 16,
+    "total_zp_roots_half_disks": 6,
+    "known_orbits_verified": 1,
+    "surviving_extra_roots": 0
+  },
+  "d85_76_p37": {
+    "label": "Fiber (7,6) [d=85] via X_{E0,E2} (p=37)",
+    "u": 7,
+    "v": 6,
+    "S": 85,
+    "p_qc": 37,
+    "M_sieve": 82140,
+    "omega_size": 8,
+    "saturation": {
+      "3": {
+        "E1": {
+          "l": 11,
+          "card": 12,
+          "ord_P": 6,
+          "vq": 1
+        },
+        "E2": {
+          "l": 23,
+          "card": 24,
+          "ord_P": 6,
+          "vq": 1
+        }
+      },
+      "5": {
+        "E1": {
+          "l": 19,
+          "card": 20,
+          "ord_P": 5,
+          "vq": 1
+        },
+        "E2": {
+          "l": 37,
+          "card": 40,
+          "ord_P": 10,
+          "vq": 1
+        }
+      },
+      "37": {
+        "E1": {
+          "l": 277,
+          "card": 296,
+          "ord_P": 37,
+          "vq": 1
+        },
+        "E2": {
+          "l": 883,
+          "card": 888,
+          "ord_P": 444,
+          "vq": 1
+        }
+      }
+    },
+    "surviving_mw_cosets": 55440,
+    "surviving_disks_mod_p": [
+      "12",
+      "25"
+    ],
+    "total_strassmann_half_disks": 16,
+    "total_zp_roots_half_disks": 10,
+    "known_orbits_verified": 1,
+    "surviving_extra_roots": 0
+  }
+}

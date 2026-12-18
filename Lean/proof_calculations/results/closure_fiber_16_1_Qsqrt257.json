@@ -1,0 +1,161 @@
+{
+  "fiber": [
+    16,
+    1
+  ],
+  "S": 257,
+  "D": 257,
+  "h_K": 3,
+  "method": "Class-number-free E_C1(Q)/2E_C1(Q) rank-2 branch pinning + exact all-primes TrueSel^2=8 (rk=1, zero CT!) on F_f2 over Q(sqrt(257)) + principal inert-prime formal-group Chabauty",
+  "branch_pinning": {
+    "base_curve": "E_C1",
+    "P1_deg": [
+      "257/4",
+      "990735/8",
+      "sqfree_Q=257"
+    ],
+    "P2_gen": [
+      "131469374677504/3142823385601",
+      "569558191972978016346112/5571600440816838401",
+      "sqfree_Q=514"
+    ],
+    "group_size": 8,
+    "complete": true,
+    "only_galois_pair_proved": true
+  },
+  "cover": "F_f2",
+  "R1": [
+    -2228190,
+    262140
+  ],
+  "R2": [
+    7710,
+    0
+  ],
+  "d_sq": 8,
+  "gp_all_primes_truesel2": "=== [(16,1) F_f2] EXACT ALL-PRIMES TRUE |Sel^2| = 32 => rk=3 (R1=262140*y - 2228190, R2=7710) ===",
+  "gp_rank1_proof": "  *** BOOM!! [(16,1) F_f2] <dA, dB>_CT = -1!! RANK DROPS 3 -> 1!! (6-WAY AUDIT=1!!) ***",
+  "torsion_witnesses": [
+    [
+      11,
+      7,
+      16
+    ],
+    [
+      11,
+      5,
+      12
+    ]
+  ],
+  "two_saturated_over_K": true,
+  "odd_q_saturation": {
+    "3": {
+      "p": 11,
+      "theta_mod_p": 5,
+      "card_Fp": 12,
+      "witness_pt": [
+        5,
+        7
+      ]
+    },
+    "5": {
+      "p": 79,
+      "theta_mod_p": 20,
+      "card_Fp": 80,
+      "witness_pt": [
+        76,
+        66
+      ]
+    },
+    "7": {
+      "p": 89,
+      "theta_mod_p": 69,
+      "card_Fp": 84,
+      "witness_pt": [
+        67,
+        37
+      ]
+    }
+  },
+  "chabauty_primes": [
+    {
+      "p": 19,
+      "m": 30,
+      "u0": [
+        0,
+        11
+      ],
+      "open_cosets": [
+        [
+          9,
+          21
+        ],
+        [],
+        [
+          6,
+          14,
+          16,
+          24
+        ],
+        [
+          15
+        ]
+      ]
+    },
+    {
+      "p": 41,
+      "m": 210,
+      "u0": [
+        9,
+        17
+      ],
+      "open_cosets": [
+        [
+          2,
+          89,
+          105,
+          121,
+          208
+        ],
+        [
+          16,
+          103,
+          104,
+          106,
+          107,
+          194
+        ],
+        [
+          19,
+          25,
+          49,
+          62,
+          83,
+          91,
+          119,
+          127,
+          148,
+          161,
+          185,
+          191
+        ],
+        [
+          14,
+          22,
+          43,
+          56,
+          80,
+          86,
+          124,
+          130,
+          154,
+          167,
+          188,
+          196
+        ]
+      ]
+    }
+  ],
+  "CLOSED": true,
+  "elapsed_sec": 1.24
+}

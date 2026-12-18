@@ -1,0 +1,105 @@
+{
+  "fiber": [
+    15,
+    7
+  ],
+  "S": 274,
+  "D_sqfree": 274,
+  "class_number_QsqrtD": 4,
+  "status": "UNCONDITIONALLY_CLOSED",
+  "method": "Class-number-free real-quadratic descent on X_{E1,E2} over Q(sqrt(274)) (h=4, ramified p=2,137) + E_C2 rank-2 branch pinning + exact bnfsunit P^3 Sel^2 (|Sel^2|=8, GROUP_CLOSED=1, NO CT needed!) + single-prime inert Chabauty p=19 (m=5) + full saturation",
+  "ec2_basis": [
+    [
+      "13871250",
+      "83615895000"
+    ],
+    [
+      "-9590000",
+      "32188835000"
+    ]
+  ],
+  "cover_cert": {
+    "D": 274,
+    "cover_kind": "F_d1",
+    "R1": [
+      -7640490,
+      -361680
+    ],
+    "R2": [
+      -2215290,
+      0
+    ],
+    "d_sq": 28,
+    "P0_X": [
+      "10418850",
+      "493200"
+    ],
+    "P0_Y": [
+      "19527267600",
+      "1165678200"
+    ],
+    "sel2_verification": {
+      "h_K": 4,
+      "Cl_S": 1,
+      "num_S_primes": 9,
+      "S_sizes": [
+        16,
+        128,
+        32
+      ],
+      "true_sel2_order": 8,
+      "rank_K": 1,
+      "group_closed": true
+    },
+    "two_saturated": true,
+    "torsion_Z2xZ2_wits": [
+      [
+        13,
+        1,
+        12
+      ],
+      [
+        13,
+        12,
+        20
+      ]
+    ],
+    "odd_q_and_p_sat": {
+      "5": {
+        "p": 13,
+        "sqrtD_mod_p": 12,
+        "card_Fp": 20,
+        "witness_pt": [
+          9,
+          7
+        ]
+      },
+      "19": {
+        "p": 151,
+        "sqrtD_mod_p": 24,
+        "card_Fp": 152,
+        "witness_pt": [
+          19,
+          44
+        ]
+      }
+    },
+    "chabauty": [
+      {
+        "p": 19,
+        "m": 5,
+        "u0": [
+          2,
+          15
+        ],
+        "open_cosets": [
+          [],
+          [],
+          [],
+          []
+        ]
+      }
+    ],
+    "elapsed_sec": 2.507
+  }
+}

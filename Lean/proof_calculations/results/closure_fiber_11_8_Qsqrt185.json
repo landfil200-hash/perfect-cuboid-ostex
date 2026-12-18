@@ -1,0 +1,189 @@
+{
+  "fiber": [
+    11,
+    8
+  ],
+  "S": 185,
+  "field": "Q(sqrt(185))",
+  "class_number": 2,
+  "cover": "F_c1 = (p1, ps, ms, p2) on X_{E1, E2}(11, 8) [1-parameter degree-4 cover]",
+  "model_Y2_X_XpR1_XpR2": {
+    "R1": [
+      -425315,
+      0
+    ],
+    "R2": [
+      -330410,
+      -21090
+    ]
+  },
+  "FullSel2_all_primes_true_rank_ub": 3,
+  "CT_4descent": {
+    "dA": [
+      "1",
+      "-9*theta - 57",
+      "-9*theta - 57"
+    ],
+    "dB": [
+      "3*theta + 19",
+      "1",
+      "3*theta + 19"
+    ],
+    "AB_minus_places": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        5,
+        2,
+        1,
+        5
+      ],
+      [
+        37,
+        2,
+        1,
+        37
+      ]
+    ],
+    "BA_minus_places": [
+      "real_1",
+      [
+        3,
+        1,
+        2,
+        9
+      ],
+      [
+        37,
+        2,
+        1,
+        37
+      ]
+    ],
+    "AT_B_minus_places": [
+      [
+        2,
+        1,
+        1,
+        2
+      ]
+    ],
+    "six_way_invariance_verified": true,
+    "proved_exact_K_rank": 1
+  },
+  "torsion_group": "(Z/2Z)^2",
+  "torsion_witnesses_split_primes": [
+    [
+      13,
+      9,
+      12
+    ],
+    [
+      13,
+      5,
+      12
+    ],
+    [
+      17,
+      4,
+      24
+    ],
+    [
+      17,
+      14,
+      16
+    ]
+  ],
+  "generator_P0_from_T185": {
+    "X": [
+      [
+        278240,
+        1
+      ],
+      [
+        17760,
+        1
+      ]
+    ],
+    "Y": [
+      [
+        30471720,
+        1
+      ],
+      [
+        -981240,
+        1
+      ]
+    ]
+  },
+  "known_rational_T_points": [
+    [
+      -1,
+      0,
+      "185"
+    ],
+    [
+      0,
+      1,
+      "57"
+    ],
+    [
+      1,
+      0,
+      "185"
+    ]
+  ],
+  "chabauty": {
+    "inert_prime_p": 109,
+    "order_m": 188,
+    "half_T": 3,
+    "kernel_index": 376,
+    "t_p": [
+      47,
+      90
+    ],
+    "saturation_witnesses": {
+      "2": "global_exact_sqrt_all_4_torsion",
+      "47": {
+        "p": 521,
+        "theta_mod_p": 449,
+        "ord_Fp": 564
+      }
+    },
+    "surviving_admissible_disks": [
+      {
+        "coset": [
+          1,
+          0
+        ],
+        "T_mod_p": 76,
+        "type": "smooth_simple",
+        "Im_c1": 67,
+        "ok": true
+      },
+      {
+        "coset": [
+          187,
+          0
+        ],
+        "T_mod_p": 76,
+        "type": "smooth_simple",
+        "Im_c1": 42,
+        "ok": true
+      }
+    ],
+    "non_degenerate_points": []
+  },
+  "STATUS": "100% UNCONDITIONALLY CLOSED \u2014 ZERO PERFECT CUBOIDS ON FIBER (11, 8) [S = 185] \u2014 46/46 = 100.000%!!",
+  "chabauty_prime_p_saturation_witness": {
+    "109_saturated_witness": {
+      "p": 1277,
+      "theta_mod_p": 870,
+      "ord_Fp": 1308
+    }
+  }
+}

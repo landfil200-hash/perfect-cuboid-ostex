@@ -1,0 +1,202 @@
+{
+  "fiber": [
+    14,
+    9
+  ],
+  "S": 277,
+  "class_number_QsqrtS": 1,
+  "status": "UNCONDITIONALLY_CLOSED",
+  "method": "Complete 8-cell Q(i) elliptic cover descent on H_2 = X_{E4,E5} reducing to 4 distinct E_A covers: 2 rank-0 via 6-way symplectic Q(i)-CT (2->0), 2 rank-1 via single-prime inert Gaussian Chabauty (p=191, p=131)",
+  "e2_rank": 1,
+  "e2_ct": "Q-CT 3 -> 1 => d2_set = [(0, 115), (0, 805)]",
+  "e1_rank": 2,
+  "e1_generators": [
+    [
+      89748,
+      49720392
+    ],
+    [
+      "2213420209/4489",
+      "108228372317065/300763"
+    ]
+  ],
+  "d1_set": [
+    [
+      1,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      277,
+      0
+    ],
+    [
+      1939,
+      0
+    ]
+  ],
+  "d2_set": [
+    [
+      0,
+      115
+    ],
+    [
+      0,
+      805
+    ]
+  ],
+  "cells_total": 8,
+  "cells_closed": 8,
+  "distinct_EA_covers": {
+    "E_A^(805,0)": {
+      "rank_Qi": 0,
+      "proof": "6-way symplectic Q(i)-CT: Sel^2 rk 2 -> 0 (E(Q(i)) = E[2])"
+    },
+    "E_A^(222985,0)": {
+      "rank_Qi": 0,
+      "proof": "6-way symplectic Q(i)-CT on MIN E_A^(222985,0) [r1=(137641,226252), r2=(-264258,0)]: Sel^2 rk 2 -> 0 (pairing=-1 at p=23,277)"
+    },
+    "E_A^(31855,0)": {
+      "rank_Qi": 1,
+      "proof": "6-way symplectic Q(i)-CT: Sel^2 rk 3 -> 1 + single-prime Chabauty p=191",
+      "cert": {
+        "R1": [
+          -1011459960,
+          461578950
+        ],
+        "R2": [
+          0,
+          -1111803210
+        ],
+        "torsion_wits": [
+          [
+            13,
+            5,
+            16
+          ],
+          [
+            13,
+            8,
+            16
+          ],
+          [
+            17,
+            4,
+            12
+          ]
+        ],
+        "odd_q_sat": {
+          "3": {
+            "p": 17,
+            "i_mod_p": 4,
+            "card_Fp": 12,
+            "witness_pt": [
+              1,
+              3
+            ]
+          },
+          "5": {
+            "p": 37,
+            "i_mod_p": 6,
+            "card_Fp": 40,
+            "witness_pt": [
+              4,
+              23
+            ]
+          }
+        },
+        "chabauty": [
+          {
+            "p": 191,
+            "m": 15,
+            "u0": [
+              112,
+              135
+            ],
+            "open_cosets": [
+              [],
+              [],
+              [],
+              []
+            ]
+          }
+        ]
+      }
+    },
+    "E_A^(115,0)": {
+      "rank_Qi": 1,
+      "proof": "Exact P^3 Sel^2 over Q(i): |Sel^2|=8 => rk=1 + single-prime Chabauty p=131",
+      "cert": {
+        "R1": [
+          -3651480,
+          1666350
+        ],
+        "R2": [
+          0,
+          -4013730
+        ],
+        "torsion_wits": [
+          [
+            13,
+            5,
+            16
+          ],
+          [
+            13,
+            8,
+            16
+          ],
+          [
+            17,
+            4,
+            24
+          ],
+          [
+            17,
+            13,
+            12
+          ]
+        ],
+        "odd_q_sat": {
+          "3": {
+            "p": 17,
+            "i_mod_p": 4,
+            "card_Fp": 24,
+            "witness_pt": [
+              9,
+              9
+            ]
+          },
+          "11": {
+            "p": 193,
+            "i_mod_p": 81,
+            "card_Fp": 220,
+            "witness_pt": [
+              138,
+              8
+            ]
+          }
+        },
+        "chabauty": [
+          {
+            "p": 131,
+            "m": 33,
+            "u0": [
+              10,
+              108
+            ],
+            "open_cosets": [
+              [],
+              [],
+              [],
+              []
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

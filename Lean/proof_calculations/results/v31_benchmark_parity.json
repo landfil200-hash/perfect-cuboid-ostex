@@ -1,0 +1,19 @@
+{
+  "exhaustive_euler2e7_parity": {
+    "v30_euler": 890,
+    "v31_euler": 890,
+    "v30_sec": 1.1675,
+    "v31_sec": 1.08,
+    "speedup": 1.081
+  },
+  "sniper_perfect_u1000_w2e7_ab": {
+    "v30_sec": 0.2594,
+    "v31_sec": 0.1007,
+    "v30_evals": 33161951,
+    "v31_evals": 17000300,
+    "wall_speedup": 2.576,
+    "eval_reduction": 1.951
+  },
+  "exhaustive_15B_20B_probe_1_of_500_sec": 3.0707,
+  "exhaustive_15B_20B_est_minutes_4vcpu": 25.59
+}

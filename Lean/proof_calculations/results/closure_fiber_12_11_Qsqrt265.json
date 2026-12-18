@@ -1,0 +1,218 @@
+{
+  "fiber": [
+    12,
+    11
+  ],
+  "S": 265,
+  "D": 265,
+  "h_K": 2,
+  "method": "Class-number-free E_C1(Q)/2E_C1(Q) rank-2 branch pinning + exact all-primes TrueSel^2=8 (rk=1, zero CT!) on F_f2 over Q(sqrt(265)) + principal inert-prime formal-group Chabauty",
+  "branch_pinning": {
+    "base_curve": "E_C1",
+    "P1_deg": [
+      "1373760",
+      "182023200"
+    ],
+    "P2_gen": [
+      "31826639820360/55636681",
+      "180051347251454263200/414994003579"
+    ],
+    "group_size": 8,
+    "complete": true,
+    "only_galois_pair_proved": true
+  },
+  "cover": "F_f2",
+  "R1": [
+    -475410,
+    73140
+  ],
+  "R2": [
+    192390,
+    0
+  ],
+  "d_sq": 44,
+  "gp_all_primes_truesel2": "EXACT ALL-PRIMES TRUE |Sel^2| = 8 => rk=1",
+  "torsion_witnesses": [
+    [
+      29,
+      16,
+      36
+    ],
+    [
+      29,
+      14,
+      36
+    ],
+    [
+      59,
+      39,
+      56
+    ]
+  ],
+  "two_saturated_over_K": true,
+  "known_deg_pairs": [
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "odd_q_saturation": {
+    "3": {
+      "p": 103,
+      "theta_mod_p": 87,
+      "card_Fp": 96,
+      "witness_pt": [
+        9,
+        55
+      ]
+    },
+    "5": {
+      "p": 73,
+      "theta_mod_p": 26,
+      "card_Fp": 80,
+      "witness_pt": [
+        36,
+        49
+      ]
+    },
+    "7": {
+      "p": 59,
+      "theta_mod_p": 39,
+      "card_Fp": 56,
+      "witness_pt": [
+        16,
+        21
+      ]
+    }
+  },
+  "chabauty_primes": [
+    {
+      "p": 13,
+      "m": 10,
+      "u0": [
+        2,
+        10
+      ],
+      "open_cosets": [
+        [
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          4,
+          6,
+          9
+        ],
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "p": 19,
+      "m": 42,
+      "u0": [
+        12,
+        17
+      ],
+      "open_cosets": [
+        [
+          4,
+          17,
+          18,
+          21,
+          24,
+          25,
+          38
+        ],
+        [
+          3,
+          4,
+          17,
+          20,
+          22,
+          25,
+          38,
+          39
+        ],
+        [
+          14,
+          16,
+          26,
+          28
+        ],
+        [
+          5,
+          7,
+          35,
+          37
+        ]
+      ]
+    },
+    {
+      "p": 41,
+      "m": 210,
+      "u0": [
+        15,
+        20
+      ],
+      "open_cosets": [
+        [
+          2,
+          89,
+          105,
+          121,
+          208
+        ],
+        [
+          16,
+          103,
+          104,
+          106,
+          107,
+          194
+        ],
+        [
+          19,
+          25,
+          49,
+          62,
+          83,
+          91,
+          119,
+          127,
+          148,
+          161,
+          185,
+          191
+        ],
+        [
+          14,
+          22,
+          43,
+          56,
+          80,
+          86,
+          124,
+          130,
+          154,
+          167,
+          188,
+          196
+        ]
+      ]
+    }
+  ],
+  "CLOSED": true,
+  "elapsed_sec": 0.29
+}

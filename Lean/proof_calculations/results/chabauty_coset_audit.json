@@ -1,0 +1,298 @@
+[
+  {
+    "label": "(2,1) d=5: E_B^(3)",
+    "p1": 7,
+    "m1": 10,
+    "p2": 11,
+    "m2": 16,
+    "gcd_m": 2,
+    "total_cosets_p1": 40,
+    "open_cosets_p1": 6,
+    "pct_open_p1": 15.0,
+    "total_cosets_p2": 64,
+    "open_cosets_p2": 6,
+    "pct_open_p2": 9.38,
+    "crt_survivors": 0,
+    "open_p1_by_torsion": [
+      [
+        3,
+        7
+      ],
+      [],
+      [],
+      [
+        2,
+        4,
+        6,
+        8
+      ]
+    ],
+    "open_p2_by_torsion": [
+      [],
+      [
+        7,
+        9
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        5,
+        11
+      ]
+    ]
+  },
+  {
+    "label": "(2,1) d=5: E_B^(15)",
+    "p1": 7,
+    "m1": 10,
+    "p2": 11,
+    "m2": 16,
+    "gcd_m": 2,
+    "total_cosets_p1": 40,
+    "open_cosets_p1": 6,
+    "pct_open_p1": 15.0,
+    "total_cosets_p2": 64,
+    "open_cosets_p2": 6,
+    "pct_open_p2": 9.38,
+    "crt_survivors": 0,
+    "open_p1_by_torsion": [
+      [
+        3,
+        7
+      ],
+      [],
+      [],
+      [
+        2,
+        4,
+        6,
+        8
+      ]
+    ],
+    "open_p2_by_torsion": [
+      [],
+      [
+        7,
+        9
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        3,
+        13
+      ]
+    ]
+  },
+  {
+    "label": "(3,1) d=10: E_B^(i)",
+    "p1": 7,
+    "m1": 10,
+    "p2": 31,
+    "m2": 63,
+    "gcd_m": 1,
+    "total_cosets_p1": 40,
+    "open_cosets_p1": 6,
+    "pct_open_p1": 15.0,
+    "total_cosets_p2": 252,
+    "open_cosets_p2": 6,
+    "pct_open_p2": 2.38,
+    "crt_survivors": 0,
+    "open_p1_by_torsion": [
+      [
+        3,
+        7
+      ],
+      [],
+      [
+        2,
+        4,
+        6,
+        8
+      ],
+      []
+    ],
+    "open_p2_by_torsion": [
+      [],
+      [
+        8,
+        55
+      ],
+      [],
+      [
+        7,
+        28,
+        35,
+        56
+      ]
+    ]
+  },
+  {
+    "label": "(3,1) d=10: E_B^(5)",
+    "p1": 7,
+    "m1": 10,
+    "p2": 31,
+    "m2": 126,
+    "gcd_m": 2,
+    "total_cosets_p1": 40,
+    "open_cosets_p1": 6,
+    "pct_open_p1": 15.0,
+    "total_cosets_p2": 504,
+    "open_cosets_p2": 14,
+    "pct_open_p2": 2.78,
+    "crt_survivors": 0,
+    "open_p1_by_torsion": [
+      [
+        3,
+        7
+      ],
+      [],
+      [
+        2,
+        4,
+        6,
+        8
+      ],
+      []
+    ],
+    "open_p2_by_torsion": [
+      [
+        8,
+        118
+      ],
+      [
+        55,
+        62,
+        64,
+        71
+      ],
+      [
+        7,
+        35,
+        91,
+        119
+      ],
+      [
+        28,
+        56,
+        70,
+        98
+      ]
+    ]
+  },
+  {
+    "label": "(3,2) d=13: E_B^(5)",
+    "p1": 11,
+    "m1": 26,
+    "p2": 23,
+    "m2": 32,
+    "gcd_m": 2,
+    "total_cosets_p1": 104,
+    "open_cosets_p1": 22,
+    "pct_open_p1": 21.15,
+    "total_cosets_p2": 128,
+    "open_cosets_p2": 2,
+    "pct_open_p2": 1.56,
+    "crt_survivors": 0,
+    "open_p1_by_torsion": [
+      [
+        5,
+        6,
+        7,
+        9,
+        17,
+        19,
+        20,
+        21
+      ],
+      [
+        4,
+        22
+      ],
+      [
+        4,
+        6,
+        7,
+        8,
+        12,
+        14,
+        18,
+        19,
+        20,
+        22
+      ],
+      [
+        9,
+        17
+      ]
+    ],
+    "open_p2_by_torsion": [
+      [],
+      [
+        15,
+        17
+      ],
+      [],
+      []
+    ]
+  },
+  {
+    "label": "(3,2) d=13: E_B^(65)",
+    "p1": 11,
+    "m1": 26,
+    "p2": 23,
+    "m2": 32,
+    "gcd_m": 2,
+    "total_cosets_p1": 104,
+    "open_cosets_p1": 22,
+    "pct_open_p1": 21.15,
+    "total_cosets_p2": 128,
+    "open_cosets_p2": 2,
+    "pct_open_p2": 1.56,
+    "crt_survivors": 0,
+    "open_p1_by_torsion": [
+      [
+        4,
+        5,
+        7,
+        9,
+        17,
+        19,
+        21,
+        22
+      ],
+      [
+        6,
+        20
+      ],
+      [
+        4,
+        6,
+        8,
+        9,
+        12,
+        14,
+        17,
+        18,
+        20,
+        22
+      ],
+      [
+        7,
+        19
+      ]
+    ],
+    "open_p2_by_torsion": [
+      [],
+      [
+        15,
+        17
+      ],
+      [],
+      []
+    ]
+  }
+]
