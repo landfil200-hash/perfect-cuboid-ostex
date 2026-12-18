@@ -30,7 +30,7 @@ A self-contained, machine-verified open research repository organized into **thr
 | Folder | Contents |
 | --- | --- |
 | **`EN/`** | Complete English publication package: research paper (`PAPER_EN.md`, `PAPER_EN.tex`), worked example & proof of formula $$\mathrm{M_{os}}$$ (`EXAMPLE_PROOF_EN.md`), applications (`APPLICATIONS_EN.md`), reproducibility guide (`REPRODUCIBILITY_EN.md`), `SUMMARY_EN.md`, 4 figures at 300 DPI (`EN/figures/`), and 6-slide presentation PDF (`EN/slides/`). |
-| **`RU/`** | Полный русскоязычный пакет: научная статья (`PAPER_RU.md`, `PAPER_RU.tex`), отдельный пример и доказательство по формуле $$\mathrm{M_{os}}$$ (`ПРИМЕР_И_ДОКАЗАТЕЛЬСТВО_RU.md`), `APPLICATIONS_RU.md`, `REPRODUCIBILITY_RU.md`, `SUMMARY_RU.md`, `ГИД_ДЛЯ_АВТОРА_МАКСА_ОСТЕКСА.md`, 4 иллюстрации 300 DPI (`RU/figures/`) и 6-слайдовая презентация PDF (`RU/slides/`). |
+| **`RU/`** | Полный русскоязычный пакет: научная статья (`PAPER_RU.md`, `PAPER_RU.tex`), отдельный пример и доказательство по формуле $$\mathrm{M_{os}}$$ (`ПРИМЕР_И_ДОКАЗАТЕЛЬСТВО_RU.md`), `APPLICATIONS_RU.md`, `REPRODUCIBILITY_RU.md`, `SUMMARY_RU.md`, 4 иллюстрации 300 DPI (`RU/figures/`) и 6-слайдовая презентация PDF (`RU/slides/`). |
 | **`Lean/`** | Complete formal & computational core: **12 pure-core Lean 4 v4.37.0 modules** (`Module21`, `Module23`–`Module33`, `PerfectCuboid.lean`, `lakefile.toml`, `lean-toolchain`, `verify_lean_all.py` — 12,174 lines, 152 axiom-checked theorems, 0 Mathlib, 0 `sorry`, 0 `native_decide`) plus **`Lean/proof_calculations/`** containing all Python / PARI/GP descent & Chabauty scripts (`analysis/`), C++20/OpenMP CRT sieving engine (`cpp/sniper_cluster_v31.cpp`), and verified JSON certificates (`results/`). |
 
 ---
