@@ -78,10 +78,9 @@ This entire project was built independently and free of charge, and every proof,
 
 If you or your organization would like to sponsor compute time or independent student research:
 
-- **Crypto — USDT (ERC-20 / Ethereum Mainnet, Bybit / Web3):** `[АДРЕС_КОШЕЛЬКА_ETH_ERC20]`
-- **Crypto — USDT (TRC-20 / Tron, low fee, Bybit):** `[АДРЕС_КОШЕЛЬКА_USDT_TRC20]`
-- **International Card / Payment Link:** `[FOREIGN_CARD_OR_PAYMENT_LINK]`
-- **ЮMoney (Россия — ссылка на сбор):** `[ССЫЛКА_НА_СБОР_ЮMONEY]`
-- **Карта РФ (опционально):** `[НОМЕР_КАРТЫ_РФ]`
+- **Crypto — ETH / USDT (ERC-20 / Ethereum, Bybit):** `0x8f3ef5b4274360cdfb6c640ac20a9f458bd6c0d3`
+- **Crypto — USDT (TRC-20 / Tron, Bybit):** `TN5KG3wUY5ktfwr9BL5XRNuULbm5Qhc3j5`
+- **Direct Card / Bank Transfer (by request):** `If you would like to support the research via a card or bank transfer, please message me directly on Telegram (`@anza_kadze`) or Discord (`@yoh_liebert`).`
+- **ЮMoney (сбор РФ):** yoomoney.ru/to/4100119626855153
 
 *(All research outputs remain 100% open and freely verifiable regardless of sponsorship.)*
